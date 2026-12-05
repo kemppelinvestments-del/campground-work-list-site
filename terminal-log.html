@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terminal log: Campground Daily Work List</title>
+<meta name="description" content="A real record of the terminal commands I used to clone this site, change it, commit it and send it back to GitHub.">
+<style>
+:root{--main:#1f5f46;--ink:#17201b;--mute:#566159;--bg:#f6f3ec;--card:#fffdf8;--line:#ddd6c6}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:900px;margin:0 auto;padding:0 6vw}header{background:var(--main);color:#fff;padding:48px 0 38px}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.1;margin:.2em 0}h2{font-size:23px;margin:30px 0 8px}
+pre{background:#0f1a15;color:#d7efe2;padding:16px 18px;border-radius:12px;overflow:auto;font:14px/1.5 ui-monospace,Menlo,Consolas,monospace}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px 22px 14px}a{color:var(--main);font-weight:600}
+footer{padding:30px 0 50px;color:var(--mute);font-size:15px}
+</style></head><body>
+<header><div class="wrap"><div style="letter-spacing:.12em;text-transform:uppercase;font-size:13px;opacity:.85;font-weight:600">Terminal log</div><h1>What I typed, and what came back</h1>
+<p style="margin:0;max-width:36em">I cloned this site from GitHub, changed a file, and sent the change back, all from the terminal. This page is the real output, copied from the session.</p></div></header>
+<main class="wrap">
+<h2>What I learned</h2>
+<div class="card"><ul><li><b>git clone</b> copies a repo from GitHub to my machine. <b>ls -la</b> shows what came with it, including the hidden <b>.git</b> folder.</li>
+<li><b>git status</b> was empty before my change and showed <b>M index.html</b> after it. <b>git diff --stat</b> shows how much changed.</li>
+<li><b>git config</b> tells Git who I am. Without it, a commit can fail with &ldquo;Author identity unknown&rdquo;.</li>
+<li>A commit saves a version and <b>git push</b> sends it to GitHub. Vercel then serves the new files.</li></ul>
+<p><b>What I did differently from the guide:</b> I ran this on a cloud Linux box, not a laptop. The site is plain HTML, so there was no <b>npm install</b>, and I served it locally with Python&rsquo;s built-in web server. I did not use the Vercel CLI: I published through the Vercel connector instead. The GitHub CLI <b>gh</b> was already signed in.</p></div>
+<h2>The session</h2>
+<pre>$ pwd
+/workspace/handshake_missions/work/term
+$ node --version
+v24.22.1
+$ git --version
+git version 2.47.3
+$ gh --version | head -1
+gh version 2.103.0 (2026-10-21)
+$ git clone https://github.com/kemppelinvestments-del/campground-work-list-site.git
+Cloning into &#x27;campground-work-list-site&#x27;...
+$ cd campground-work-list-site &amp;&amp; ls -la
+total 24
+drwxr-xr-x 3 box box 4096 Dec  4 21:08 .
+drwxr-xr-x 3 box box 4096 Dec  4 21:08 ..
+drwxr-xr-x 8 box box 4096 Dec  4 21:08 .git
+-rw-r--r-- 1 box box  250 Dec  4 21:08 README.md
+-rw-r--r-- 1 box box 4310 Dec  4 21:08 index.html
+$ git log --oneline | head -5
+f6d7cc9 Add &#x27;Now on GitHub&#x27; line under the headline
+32c29c8 First version: project page
+$ wc -l index.html
+54 index.html
+$ curl -s -o /dev/null -w &#x27;local site: HTTP %{http_code}\n&#x27; http://localhost:8123/
+local site: HTTP 200
+$ git status --short
+$ git status --short
+ M index.html
+$ git diff --stat
+ index.html | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+$ git config user.name
+$ git config user.name &#x27;Carter Kemppel&#x27;
+$ git config user.email kemppelinvestments@gmail.com
+$ git config user.name
+Carter Kemppel
+</pre>
+
+<p><a href="./">Back to the project page</a> &middot; <a href="https://github.com/kemppelinvestments-del/campground-work-list-site">Code on GitHub</a></p>
+</main>
+<footer><div class="wrap">Made by Carter Kemppel, Jonesville, NC.</div></footer></body></html>
