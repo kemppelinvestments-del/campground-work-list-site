@@ -2,89 +2,125 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Terminal log: Campground Daily Work List</title>
 <meta name="description" content="A real record of the terminal commands I used to clone this site, change it, commit it and send it back to GitHub.">
+<link rel="icon" href="data:,"><style>@font-face{font-family:"Inter";src:url(/fonts/inter-var.woff2) format("woff2");font-weight:100 900;font-display:swap}@font-face{font-family:"JetBrains Mono";src:url(/fonts/jbmono-var.woff2) format("woff2");font-weight:100 800;font-display:swap}:root{color-scheme:light;--font:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;--t-xs:12px;--t-sm:13px;--t-base:14px;--t-md:16px;--t-lg:20px;--t-xl:24px;--t-2xl:32px;--t-3xl:clamp(32px,5vw,44px);--s-1:4px;--s-2:8px;--s-3:12px;--s-4:16px;--s-5:24px;--s-6:32px;--s-7:48px;--s-8:64px;--s-9:96px;--r-sm:6px;--r-md:10px;--r-lg:14px;--r-xl:20px;--r-full:999px;--bg:#fafafa;--surface:#ffffff;--surface-2:#f4f4f5;--surface-3:#ececef;--border:#e4e4e7;--border-strong:#d4d4d8;--text:#09090b;--text-2:#3f3f46;--muted:#52525b;--faint:#63636b;--accent:#4f46e5;--accent-hover:#4338ca;--accent-soft:#eef2ff;--accent-text:#3730a3;--on-accent:#ffffff;--ok:#15803d;--ok-soft:#ecfdf3;--ok-border:#bbf7d0;--warn:#b45309;--warn-soft:#fffbeb;--warn-border:#fde68a;--bad:#b91c1c;--bad-soft:#fef2f2;--bad-border:#fecaca;--info:#1d4ed8;--info-soft:#eff6ff;--info-border:#bfdbfe;--shadow-xs:0 1px 2px rgba(16,16,20,.05);--shadow-sm:0 1px 2px rgba(16,16,20,.04),0 2px 8px rgba(16,16,20,.04);--shadow-md:0 1px 2px rgba(16,16,20,.04),0 8px 24px rgba(16,16,20,.06);--shadow-lg:0 2px 4px rgba(16,16,20,.04),0 24px 48px rgba(16,16,20,.10);--ring:0 0 0 3px color-mix(in srgb,var(--accent) 28%,transparent);--ease:cubic-bezier(.2,.8,.2,1);--d-fast:150ms;--d:240ms;--d-slow:420ms;}[data-theme=dark]{color-scheme:dark;--bg:#09090b;--surface:#111113;--surface-2:#18181b;--surface-3:#202024;--border:#232327;--border-strong:#2f2f35;--text:#fafafa;--text-2:#d4d4d8;--muted:#a1a1aa;--faint:#8b8b94;--accent:#818cf8;--accent-hover:#a5b4fc;--accent-soft:rgba(129,140,248,.12);--accent-text:#c7d2fe;--on-accent:#0b0b1a;--ok:#4ade80;--ok-soft:rgba(74,222,128,.10);--ok-border:rgba(74,222,128,.28);--warn:#fbbf24;--warn-soft:rgba(251,191,36,.10);--warn-border:rgba(251,191,36,.30);--bad:#f87171;--bad-soft:rgba(248,113,113,.10);--bad-border:rgba(248,113,113,.30);--info:#60a5fa;--info-soft:rgba(96,165,250,.10);--info-border:rgba(96,165,250,.30);--shadow-xs:0 1px 2px rgba(0,0,0,.4);--shadow-sm:0 1px 2px rgba(0,0,0,.4),0 0 0 1px rgba(255,255,255,.02);--shadow-md:0 8px 24px rgba(0,0,0,.45);--shadow-lg:0 24px 48px rgba(0,0,0,.55);}*,*::before,*::after{box-sizing:border-box}html{-webkit-text-size-adjust:100%;text-size-adjust:100%}body{margin:0;font-family:var(--font);font-size:var(--t-base);line-height:1.55;color:var(--text);background:var(--bg);font-feature-settings:"cv11","ss01","ss03";-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;transition:background var(--d) var(--ease),color var(--d) var(--ease)}h1,h2,h3,h4{margin:0;color:var(--text);letter-spacing:-.018em;font-weight:600}h1{font-size:var(--t-3xl);line-height:1.08;letter-spacing:-.032em}h2{font-size:var(--t-lg);line-height:1.3}h3{font-size:var(--t-md);line-height:1.4}p{margin:0}a{color:var(--accent-text);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}code,kbd,.mono{font-family:var(--mono);font-size:.92em}::selection{background:color-mix(in srgb,var(--accent) 22%,transparent)}:focus-visible{outline:none;box-shadow:var(--ring);border-radius:var(--r-sm)}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.icon{width:16px;height:16px;flex:none;stroke-width:1.75}.icon-lg{width:20px;height:20px}.container{width:100%;max-width:1200px;margin:0 auto;padding:0 var(--s-4)}@media(min-width:768px){.container{padding:0 var(--s-6)}}.stack{display:flex;flex-direction:column;gap:var(--s-4)}.row{display:flex;align-items:center;gap:var(--s-2);flex-wrap:wrap}.muted{color:var(--muted)}.faint{color:var(--faint)}.eyebrow{font-size:var(--t-xs);font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--faint)}.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(180%) blur(12px);-webkit-backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--border)}.topbar .container{display:flex;align-items:center;justify-content:space-between;height:56px;gap:var(--s-3)}.brand{display:flex;align-items:center;gap:var(--s-2);font-weight:600;font-size:var(--t-base);color:var(--text);letter-spacing:-.01em}.brand-mark{width:24px;height:24px;border-radius:7px;display:grid;place-items:center;background:var(--accent);color:var(--on-accent);box-shadow:inset 0 1px 0 rgba(255,255,255,.25)}.brand-mark .icon{width:14px;height:14px}.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);box-shadow:var(--shadow-sm)}.card-pad{padding:var(--s-5)}@media(max-width:480px){.card-pad{padding:var(--s-4)}}.card-head{display:flex;align-items:center;justify-content:space-between;gap:var(--s-3);padding:var(--s-4) var(--s-5);border-bottom:1px solid var(--border)}@media(max-width:480px){.card-head{padding:var(--s-3) var(--s-4)}}.card-title{display:flex;align-items:center;gap:var(--s-2);font-size:var(--t-base);font-weight:600}.card-title .icon{color:var(--faint)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--s-2);height:36px;padding:0 var(--s-4);border-radius:var(--r-md);border:1px solid transparent;font:inherit;font-weight:500;font-size:var(--t-base);cursor:pointer;white-space:nowrap;transition:background var(--d-fast) var(--ease),border-color var(--d-fast) var(--ease),box-shadow var(--d-fast) var(--ease),transform var(--d-fast) var(--ease),color var(--d-fast)}.btn:active{transform:translateY(1px)}.btn:disabled{opacity:.55;cursor:not-allowed;transform:none}.btn-primary{background:var(--accent);color:var(--on-accent);box-shadow:var(--shadow-xs),inset 0 1px 0 rgba(255,255,255,.18)}.btn-primary:hover:not(:disabled){background:var(--accent-hover)}.btn-secondary{background:var(--surface);color:var(--text);border-color:var(--border);box-shadow:var(--shadow-xs)}.btn-secondary:hover:not(:disabled){background:var(--surface-2);border-color:var(--border-strong)}.btn-ghost{background:transparent;color:var(--muted)}.btn-ghost:hover:not(:disabled){background:var(--surface-2);color:var(--text)}.btn-sm{height:30px;padding:0 var(--s-3);font-size:var(--t-sm);border-radius:var(--r-sm)}.btn-lg{height:44px;padding:0 var(--s-5);font-size:var(--t-md)}.btn-icon{width:36px;padding:0}.btn-danger{background:var(--bad-soft);color:var(--bad);border-color:var(--bad-border)}.chip{display:inline-flex;align-items:center;gap:6px;height:22px;padding:0 var(--s-2);border-radius:var(--r-full);font-size:var(--t-xs);font-weight:500;line-height:1;white-space:nowrap;background:var(--surface-2);color:var(--text-2);border:1px solid var(--border)}.chip .icon{width:12px;height:12px}.chip-accent{background:var(--accent-soft);color:var(--accent-text);border-color:transparent}.chip-ok{background:var(--ok-soft);color:var(--ok);border-color:var(--ok-border)}.chip-warn{background:var(--warn-soft);color:var(--warn);border-color:var(--warn-border)}.chip-bad{background:var(--bad-soft);color:var(--bad);border-color:var(--bad-border)}.chip-info{background:var(--info-soft);color:var(--info);border-color:var(--info-border)}.dot{width:6px;height:6px;border-radius:50%;background:currentColor;flex:none}.input,.textarea,.select{width:100%;font:inherit;font-size:var(--t-base);color:var(--text);background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);padding:9px var(--s-3);box-shadow:var(--shadow-xs);transition:border-color var(--d-fast),box-shadow var(--d-fast)}.input:focus,.textarea:focus,.select:focus{outline:none;border-color:var(--accent);box-shadow:var(--ring)}.textarea{font-family:var(--mono);font-size:13px;line-height:1.6;resize:vertical}.label{display:block;font-size:var(--t-sm);font-weight:500;color:var(--text-2);margin-bottom:6px}.switch{display:flex;align-items:flex-start;gap:var(--s-3);cursor:pointer;font-size:var(--t-sm);color:var(--muted)}.switch input{appearance:none;-webkit-appearance:none;flex:none;width:32px;height:18px;border-radius:99px;background:var(--surface-3);border:1px solid var(--border-strong);position:relative;cursor:pointer;margin:1px 0 0;transition:background var(--d-fast)}.switch input::after{content:"";position:absolute;top:1px;left:1px;width:14px;height:14px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.25);transition:transform var(--d) var(--ease)}.switch input:checked{background:var(--warn);border-color:var(--warn)}.switch input:checked::after{transform:translateX(14px)}.seg{display:inline-flex;padding:3px;gap:2px;background:var(--surface-2);border:1px solid var(--border);border-radius:var(--r-md)}.seg button{font:inherit;font-size:var(--t-sm);font-weight:500;border:0;background:transparent;color:var(--muted);height:28px;padding:0 var(--s-3);border-radius:7px;cursor:pointer;transition:all var(--d-fast) var(--ease)}.seg button[aria-pressed=true]{background:var(--surface);color:var(--text);box-shadow:var(--shadow-xs)}.stat-label{font-size:var(--t-sm);color:var(--muted)}.stat-value{font-size:var(--t-2xl);font-weight:600;letter-spacing:-.03em;line-height:1.1;font-variant-numeric:tabular-nums}.empty{display:flex;flex-direction:column;align-items:center;text-align:center;gap:var(--s-2);padding:var(--s-7) var(--s-5);color:var(--muted)}.empty-icon{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--surface-2);border:1px solid var(--border);color:var(--faint);margin-bottom:var(--s-2)}.empty-icon .icon{width:20px;height:20px}.empty h3{font-size:var(--t-base)}.empty p{font-size:var(--t-sm);max-width:36ch}.skel{background:linear-gradient(90deg,var(--surface-2) 0%,var(--surface-3) 50%,var(--surface-2) 100%);background-size:200% 100%;animation:skel 1.4s ease-in-out infinite;border-radius:var(--r-sm)}@keyframes skel{0%{background-position:200% 0}100%{background-position:-200% 0}}.spin{animation:spin .9s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}.fade-in{animation:fadeIn var(--d-slow) var(--ease) both}@keyframes fadeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}hr.sep{border:0;border-top:1px solid var(--border);margin:0}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}p a,dd a,li a,.proof a{text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor 40%,transparent);text-underline-offset:3px}/* shared app-shell additions (premium mission apps) */
+html{scroll-behavior:smooth}
+body{min-height:100vh;overflow-x:hidden}
+img,svg,canvas{max-width:100%}
+.glow{position:absolute;inset:0 0 auto 0;height:420px;pointer-events:none;z-index:0;background:radial-gradient(600px 260px at 15% -40px,color-mix(in srgb,var(--accent) 16%,transparent),transparent 70%),radial-gradient(520px 240px at 90% -80px,color-mix(in srgb,var(--accent) 9%,transparent),transparent 70%)}
+.glow::after{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--border) 1px,transparent 1px),linear-gradient(90deg,var(--border) 1px,transparent 1px);background-size:32px 32px;opacity:.35;-webkit-mask-image:linear-gradient(to bottom,#000,transparent 85%);mask-image:linear-gradient(to bottom,#000,transparent 85%)}
+.shell{position:relative;z-index:1}
+.topbar .actions{display:flex;align-items:center;gap:var(--s-1)}
+.brand small{font-weight:500;color:var(--faint);font-size:var(--t-sm)}
+.theme-btn .i-sun{display:none}[data-theme=dark] .theme-btn .i-sun{display:block}[data-theme=dark] .theme-btn .i-moon{display:none}
+.hero-head{padding:var(--s-7) 0 var(--s-5)}
+@media(max-width:600px){.hero-head{padding:var(--s-5) 0 var(--s-4)}}
+.hero-head .chips{display:flex;flex-wrap:wrap;gap:var(--s-2);margin-bottom:var(--s-4)}
+.hero-head h1{max-width:20ch}
+.lead{font-size:var(--t-md);color:var(--muted);max-width:62ch;margin-top:var(--s-3);line-height:1.6}
+.section{margin:var(--s-5) 0}
+.grid-2{display:grid;gap:var(--s-4)}
+@media(min-width:960px){.grid-2{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--s-5)}}
+.grid-side{display:grid;gap:var(--s-4)}
+@media(min-width:960px){.grid-side{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--s-5);align-items:start}.sticky-col{position:sticky;top:80px}}
+.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s-3)}
+@media(min-width:900px){.kpis{grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s-4)}}
+.kpi{padding:var(--s-4)}
+.kpi .stat-value{font-size:26px;margin-top:6px}
+@media(min-width:900px){.kpi{padding:var(--s-5)}.kpi .stat-value{font-size:var(--t-2xl)}}
+.kpi .hint{font-size:var(--t-xs);color:var(--faint);margin-top:6px}
+.callout{display:flex;gap:var(--s-3);align-items:flex-start;padding:var(--s-3) var(--s-4);border-radius:var(--r-md);background:var(--surface-2);border:1px solid var(--border);color:var(--text-2);font-size:var(--t-sm);line-height:1.55}
+.callout>.icon{margin-top:2px;color:var(--faint)}
+.callout-info{background:var(--info-soft);border-color:var(--info-border)}.callout-info>.icon{color:var(--info)}
+.callout-warn{background:var(--warn-soft);border-color:var(--warn-border)}.callout-warn>.icon{color:var(--warn)}
+.callout b{color:var(--text)}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.table{width:100%;border-collapse:separate;border-spacing:0;font-size:var(--t-sm)}
+.table th{text-align:left;font-weight:500;color:var(--faint);font-size:var(--t-xs);text-transform:uppercase;letter-spacing:.05em;padding:10px var(--s-4);border-bottom:1px solid var(--border);background:var(--surface-2);white-space:nowrap}
+.table td{padding:12px var(--s-4);border-bottom:1px solid var(--border);vertical-align:top;color:var(--text-2)}
+.table tr:last-child td{border-bottom:0}
+.table tbody tr{transition:background var(--d-fast)}.table tbody tr:hover{background:color-mix(in srgb,var(--surface-2) 60%,transparent)}
+.num{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+.footer{border-top:1px solid var(--border);margin-top:var(--s-8);padding:var(--s-5) 0 var(--s-6);color:var(--faint);font-size:var(--t-sm)}
+.footer .container{display:flex;flex-wrap:wrap;gap:var(--s-3);justify-content:space-between;align-items:center}
+.footer a{color:var(--muted)}
+.prose{color:var(--text-2);line-height:1.65}.prose p+p{margin-top:var(--s-3)}
+.prose ul,.prose ol{padding-left:1.2em;margin:var(--s-2) 0}.prose li{margin:4px 0}
+.list-plain{list-style:none;margin:0;padding:0}
+.divide>*+*{border-top:1px solid var(--border)}
+.tabs{display:flex;gap:var(--s-1);overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--border);padding:0 var(--s-1)}
+.tabs::-webkit-scrollbar{display:none}
+.tab{font:inherit;font-size:var(--t-sm);font-weight:500;color:var(--muted);background:none;border:0;border-bottom:2px solid transparent;padding:10px var(--s-3);cursor:pointer;white-space:nowrap;display:inline-flex;gap:6px;align-items:center;margin-bottom:-1px;transition:color var(--d-fast),border-color var(--d-fast)}
+.tab:hover{color:var(--text)}.tab[aria-selected=true]{color:var(--text);border-bottom-color:var(--accent)}
+.bar-track{height:8px;border-radius:99px;background:var(--surface-3);overflow:hidden}
+.bar-fill{height:100%;border-radius:99px;background:var(--accent);transition:width var(--d-slow) var(--ease)}
+.kbd{font-family:var(--mono);font-size:11px;padding:1px 6px;border:1px solid var(--border);border-bottom-width:2px;border-radius:5px;background:var(--surface);color:var(--muted)}
+.code-block{font-family:var(--mono);font-size:12.5px;line-height:1.65;background:var(--surface-2);border:1px solid var(--border);border-radius:var(--r-md);padding:var(--s-3) var(--s-4);overflow-x:auto;white-space:pre;color:var(--text-2)}
+@media(max-width:600px){.input,.select,.textarea{font-size:16px}}
+.reveal{animation:fadeIn var(--d-slow) var(--ease) both}
+.reveal-2{animation-delay:60ms}.reveal-3{animation-delay:120ms}.reveal-4{animation-delay:180ms}
+.input,.select,.textarea{min-width:0;max-width:100%}
+.grid-side>*,.grid-2>*,.cols>*{min-width:0}
+input[type=date].input{-webkit-appearance:none;appearance:none;min-height:38px}
+@media(max-width:640px){
+.table.rtable thead{display:none}
+.table.rtable,.table.rtable tbody,.table.rtable tr,.table.rtable td{display:block;width:100%}
+.table.rtable tr{padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border)}
+.table.rtable tr:last-child{border-bottom:0}
+.table.rtable td{border:0;padding:4px 0;min-width:0!important;display:flex;justify-content:space-between;gap:var(--s-3);align-items:flex-start}
+.table.rtable td[data-label]::before{content:attr(data-label);color:var(--faint);font-size:var(--t-xs);flex:none;max-width:45%;padding-top:2px}
+.table.rtable td.lead-cell{display:block;padding-bottom:var(--s-2)}
+.table.rtable td.blockcell{display:block}.table.rtable td.blockcell::before{display:block;margin-bottom:2px}
+}
+@media(max-width:480px){.brand small{display:none}}
+</style><script>(function(){var k='ck-theme',s=localStorage.getItem(k),d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.dataset.theme=d?'dark':'light';
+window.toggleTheme=function(){var n=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=n;localStorage.setItem(k,n)};})();</script>
 <style>
-:root{--main:#1f5f46;--ink:#17201b;--mute:#566159;--bg:#f6f3ec;--card:#fffdf8;--line:#ddd6c6}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-.wrap{max-width:900px;margin:0 auto;padding:0 6vw}header{background:var(--main);color:#fff;padding:48px 0 38px}
-h1{font-size:clamp(30px,5vw,46px);line-height:1.1;margin:.2em 0}h2{font-size:23px;margin:30px 0 8px}
-pre{background:#0f1a15;color:#d7efe2;padding:16px 18px;border-radius:12px;overflow:auto;font:14px/1.5 ui-monospace,Menlo,Consolas,monospace}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px 22px 14px}a{color:var(--main);font-weight:600}
-footer{padding:30px 0 50px;color:var(--mute);font-size:15px}
+:root{--accent:#4d7c0f;--accent-hover:#3f6212;--accent-soft:#f7fee7;--accent-text:#3f6212}
+[data-theme=dark]{--accent:#a3e635;--accent-hover:#bef264;--accent-soft:rgba(163,230,53,.12);--accent-text:#d9f99d;--on-accent:#1a2e05}
+.sec{padding:var(--s-6) 0 0}.sec h2{font-size:var(--t-xl);letter-spacing:-.02em;margin-bottom:var(--s-3)}
+.eyebrow{font-weight:600;font-size:var(--t-xs);letter-spacing:.1em;text-transform:uppercase;color:var(--accent-text);margin-bottom:var(--s-2);display:block}
+.learn{list-style:none;padding:0;margin:0;display:grid;gap:var(--s-3)}@media(min-width:860px){.learn{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.learn li{display:flex;gap:var(--s-3);padding:var(--s-4) var(--s-5);color:var(--text-2);line-height:1.6;font-size:var(--t-base)}
+.learn li .ic{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent-text);flex:none}
+.learn b{color:var(--text);font-family:var(--mono);font-size:.9em;font-weight:500;background:var(--surface-2);border:1px solid var(--border);border-radius:5px;padding:0 5px}
+.callout b{font-family:var(--mono);font-size:.9em;font-weight:500}.callout b.plain{font-family:var(--font);font-size:1em;font-weight:600}
+.term{background:#0b0f0c;border:1px solid #1f2a22;border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow-lg)}
+.term-bar{display:flex;align-items:center;gap:var(--s-3);padding:8px 8px 8px var(--s-4);border-bottom:1px solid #1f2a22;background:#111712}
+.term-bar .dots{display:flex;gap:6px}.term-bar .dots i{width:11px;height:11px;border-radius:50%;background:#3a463d}
+.term-bar .dots i:nth-child(1){background:#ff5f57}.term-bar .dots i:nth-child(2){background:#febc2e}.term-bar .dots i:nth-child(3){background:#28c840}
+.term-bar .tt{font:500 12px var(--mono);color:#8a998e;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.term-bar .copybtn{color:#b6c4ba}.term-bar .copybtn:hover{background:#1c241e;color:#fff}
+.term pre{margin:0;padding:var(--s-4) var(--s-5);overflow:auto;font:13px/1.65 var(--mono);color:#a8b8ad;max-height:none}
+.term .ln{display:block;white-space:pre}
+.term .cmd{color:#ecfdf3;font-weight:500}.term .ps{color:#a3e635}
+@media(max-width:600px){.term pre{font-size:12px;padding:var(--s-3) var(--s-4)}.copybtn span{display:none}}
+.nav-links{display:flex;gap:var(--s-2);flex-wrap:wrap;margin-top:var(--s-5)}
 </style></head><body>
-<header><div class="wrap"><div style="letter-spacing:.12em;text-transform:uppercase;font-size:13px;opacity:.85;font-weight:600">Terminal log</div><h1>What I typed, and what came back</h1>
-<p style="margin:0;max-width:36em">I cloned this site from GitHub, changed a file, and sent the change back, all from the terminal. This page is the real output, copied from the session.</p></div></header>
-<main class="wrap">
-<h2>What I learned</h2>
-<div class="card"><ul><li><b>git clone</b> copies a repo from GitHub to my machine. <b>ls -la</b> shows what came with it, including the hidden <b>.git</b> folder.</li>
-<li><b>git status</b> was empty before my change and showed <b>M index.html</b> after it. <b>git diff --stat</b> shows how much changed.</li>
-<li><b>git config</b> tells Git who I am. Without it, a commit can fail with &ldquo;Author identity unknown&rdquo;.</li>
-<li>A commit saves a version and <b>git push</b> sends it to GitHub. Vercel then serves the new files.</li></ul>
-<p><b>What I did differently from the guide:</b> I ran this on a cloud Linux box, not a laptop. The site is plain HTML, so there was no <b>npm install</b>, and I served it locally with Python&rsquo;s built-in web server. I did not use the Vercel CLI: I published through the Vercel connector instead. The GitHub CLI <b>gh</b> was already signed in.</p></div>
-<h2>The session</h2>
-<pre>$ pwd
-/workspace/handshake_missions/work/term
-$ node --version
-v24.22.1
-$ git --version
-git version 2.47.3
-$ gh --version | head -1
-gh version 2.103.0 (2026-10-21)
-$ git clone https://github.com/kemppelinvestments-del/campground-work-list-site.git
-Cloning into &#x27;campground-work-list-site&#x27;...
-$ cd campground-work-list-site &amp;&amp; ls -la
-total 24
-drwxr-xr-x 3 box box 4096 Dec  4 21:08 .
-drwxr-xr-x 3 box box 4096 Dec  4 21:08 ..
-drwxr-xr-x 8 box box 4096 Dec  4 21:08 .git
--rw-r--r-- 1 box box  250 Dec  4 21:08 README.md
--rw-r--r-- 1 box box 4310 Dec  4 21:08 index.html
-$ git log --oneline | head -5
-f6d7cc9 Add &#x27;Now on GitHub&#x27; line under the headline
-32c29c8 First version: project page
-$ wc -l index.html
-54 index.html
-$ curl -s -o /dev/null -w &#x27;local site: HTTP %{http_code}\n&#x27; http://localhost:8123/
-local site: HTTP 200
-$ git status --short
-$ git status --short
- M index.html
-$ git diff --stat
- index.html | 2 +-
- 1 file changed, 1 insertion(+), 1 deletion(-)
-$ git config user.name
-$ git config user.name &#x27;Carter Kemppel&#x27;
-$ git config user.email kemppelinvestments@gmail.com
-$ git config user.name
-Carter Kemppel
-$ git add -A
-$ git status --short
-M  index.html
-A  terminal-log.html
-$ git commit -m &#x27;Add terminal log page and link it from the project page&#x27;
-[main 7ce38c5] Add terminal log page and link it from the project page
- 2 files changed, 64 insertions(+), 1 deletion(-)
- create mode 100644 terminal-log.html
-$ git push origin main
-To https://github.com/kemppelinvestments-del/campground-work-list-site.git
-   f6d7cc9..7ce38c5  main -&gt; main
-$ git log --oneline | head -3
-7ce38c5 Add terminal log page and link it from the project page
-f6d7cc9 Add &#x27;Now on GitHub&#x27; line under the headline
-32c29c8 First version: project page
-</pre>
-<h2>After the push</h2><pre>$ git status --short
- M terminal-log.html
-$ git log --oneline | head -3
-7ce38c5 Add terminal log page and link it from the project page
-f6d7cc9 Add &#x27;Now on GitHub&#x27; line under the headline
-32c29c8 First version: project page
-$ gh repo view kemppelinvestments-del/campground-work-list-site --json visibility,url
-{&quot;url&quot;:&quot;https://github.com/kemppelinvestments-del/campground-work-list-site&quot;,&quot;visibility&quot;:&quot;PUBLIC&quot;}
-$ git diff HEAD~1 --stat
- index.html        |  2 +-
- terminal-log.html | 67 +++++++++++++++++++++++++++++++++++++++++++++++++++++++
- 2 files changed, 68 insertions(+), 1 deletion(-)
-</pre>
-<p><a href="./">Back to the project page</a> &middot; <a href="https://github.com/kemppelinvestments-del/campground-work-list-site">Code on GitHub</a></p>
+<div class="glow" aria-hidden="true"></div>
+<header class="topbar"><div class="container">
+ <a class="brand" href="./" style="color:inherit"><span class="brand-mark"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19h8" /><path d="m4 17 6-6-6-6" /></svg></span>Terminal log <small>· work list site</small></a>
+ <div class="actions"><a class="btn btn-ghost btn-sm" href="./"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7" /><path d="M19 12H5" /></svg>Project page</a><a class="btn btn-ghost btn-icon" href="https://github.com/kemppelinvestments-del/campground-work-list-site" aria-label="Code on GitHub"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg></a><button class="btn btn-ghost btn-icon theme-btn" onclick="toggleTheme()" aria-label="Toggle dark mode"><svg class="icon i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></svg><svg class="icon i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2" /><path d="M12 20v2" /><path d="m4.93 4.93 1.41 1.41" /><path d="m17.66 17.66 1.41 1.41" /><path d="M2 12h2" /><path d="M20 12h2" /><path d="m6.34 17.66-1.41 1.41" /><path d="m19.07 4.93-1.41 1.41" /></svg></button></div>
+</div></header>
+<main class="container">
+ <section class="hero-head reveal">
+  <div class="chips"><span class="chip chip-accent"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19h8" /><path d="m4 17 6-6-6-6" /></svg>Terminal log</span><span class="chip"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6a9 9 0 0 0-9 9V3" /><circle cx="18" cy="6" r="3" /><circle cx="6" cy="18" r="3" /></svg>git · gh</span><span class="chip chip-ok"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="m16 9-5.5 5.5L8 12" /></svg>Real output</span></div>
+  <h1>What I typed, and what came back</h1>
+  <p class="lead">I cloned this site from GitHub, changed a file, and sent the change back, all from the terminal. This page is the real output, copied from the session.</p>
+ </section>
+ <section class="sec reveal-2" style="padding-top:var(--s-3)"><span class="eyebrow">What I learned</span>
+  <ul class="learn"><li class="card"><span class="ic"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3" /><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><path d="m7 10 5 5 5-5" /></svg></span><div><b>git clone</b> copies a repo from GitHub to my machine. <b>ls -la</b> shows what came with it, including the hidden <b>.git</b> folder.</div></li><li class="card"><span class="ic"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="18" r="3" /><circle cx="6" cy="6" r="3" /><path d="M13 6h3a2 2 0 0 1 2 2v7" /><path d="M11 18H8a2 2 0 0 1-2-2V9" /></svg></span><div><b>git status</b> was empty before my change and showed <b>M index.html</b> after it. <b>git diff --stat</b> shows how much changed.</div></li><li class="card"><span class="ic"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 21a8 8 0 0 1 13.292-6" /><circle cx="10" cy="8" r="5" /><path d="m16 19 2 2 4-4" /></svg></span><div><b>git config</b> tells Git who I am. Without it, a commit can fail with &ldquo;Author identity unknown&rdquo;.</div></li><li class="card"><span class="ic"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 13v8" /><path d="M5 16.75A7 7 0 1 1 15.71 9h1.79a4.5 4.5 0 0 1 1.5 8.742" /><path d="m9 16 3-3 3 3" /></svg></span><div>A commit saves a version and <b>git push</b> sends it to GitHub. Vercel then serves the new files.</div></li></ul>
+  <div class="callout callout-info" style="margin-top:var(--s-4);font-size:var(--t-base)"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 16v-4" /><path d="M12 8h.01" /></svg><div><b class="plain">What I did differently from the guide:</b> I ran this on a cloud Linux box, not a laptop. The site is plain HTML, so there was no <b>npm install</b>, and I served it locally with Python&rsquo;s built-in web server. I did not use the Vercel CLI: I published through the Vercel connector instead. The GitHub CLI <b>gh</b> was already signed in.</div></div>
+ </section>
+ <section class="sec reveal-3"><span class="eyebrow">The session</span><h2>Clone, change, commit, push</h2>
+<div class="term"><div class="term-bar"><span class="dots"><i></i><i></i><i></i></span><span class="tt">~/work/term · bash</span><button class="btn btn-ghost btn-sm copybtn" type="button" aria-label="Copy commands"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2" /><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></svg><span>Copy commands</span></button></div><pre><span class="ln cmd"><span class="ps">$</span> pwd</span><span class="ln out">/workspace/handshake_missions/work/term</span><span class="ln cmd"><span class="ps">$</span> node --version</span><span class="ln out">v24.22.1</span><span class="ln cmd"><span class="ps">$</span> git --version</span><span class="ln out">git version 2.47.3</span><span class="ln cmd"><span class="ps">$</span> gh --version | head -1</span><span class="ln out">gh version 2.103.0 (2026-10-21)</span><span class="ln cmd"><span class="ps">$</span> git clone https://github.com/kemppelinvestments-del/campground-work-list-site.git</span><span class="ln out">Cloning into &#x27;campground-work-list-site&#x27;...</span><span class="ln cmd"><span class="ps">$</span> cd campground-work-list-site &amp;&amp; ls -la</span><span class="ln out">total 24</span><span class="ln out">drwxr-xr-x 3 box box 4096 Dec  4 21:08 .</span><span class="ln out">drwxr-xr-x 3 box box 4096 Dec  4 21:08 ..</span><span class="ln out">drwxr-xr-x 8 box box 4096 Dec  4 21:08 .git</span><span class="ln out">-rw-r--r-- 1 box box  250 Dec  4 21:08 README.md</span><span class="ln out">-rw-r--r-- 1 box box 4310 Dec  4 21:08 index.html</span><span class="ln cmd"><span class="ps">$</span> git log --oneline | head -5</span><span class="ln out">f6d7cc9 Add &#x27;Now on GitHub&#x27; line under the headline</span><span class="ln out">32c29c8 First version: project page</span><span class="ln cmd"><span class="ps">$</span> wc -l index.html</span><span class="ln out">54 index.html</span><span class="ln cmd"><span class="ps">$</span> curl -s -o /dev/null -w &#x27;local site: HTTP %{http_code}\n&#x27; http://localhost:8123/</span><span class="ln out">local site: HTTP 200</span><span class="ln cmd"><span class="ps">$</span> git status --short</span><span class="ln cmd"><span class="ps">$</span> git status --short</span><span class="ln out"> M index.html</span><span class="ln cmd"><span class="ps">$</span> git diff --stat</span><span class="ln out"> index.html | 2 +-</span><span class="ln out"> 1 file changed, 1 insertion(+), 1 deletion(-)</span><span class="ln cmd"><span class="ps">$</span> git config user.name</span><span class="ln cmd"><span class="ps">$</span> git config user.name &#x27;Carter Kemppel&#x27;</span><span class="ln cmd"><span class="ps">$</span> git config user.email kemppelinvestments@gmail.com</span><span class="ln cmd"><span class="ps">$</span> git config user.name</span><span class="ln out">Carter Kemppel</span><span class="ln cmd"><span class="ps">$</span> git add -A</span><span class="ln cmd"><span class="ps">$</span> git status --short</span><span class="ln out">M  index.html</span><span class="ln out">A  terminal-log.html</span><span class="ln cmd"><span class="ps">$</span> git commit -m &#x27;Add terminal log page and link it from the project page&#x27;</span><span class="ln out">[main 7ce38c5] Add terminal log page and link it from the project page</span><span class="ln out"> 2 files changed, 64 insertions(+), 1 deletion(-)</span><span class="ln out"> create mode 100644 terminal-log.html</span><span class="ln cmd"><span class="ps">$</span> git push origin main</span><span class="ln out">To https://github.com/kemppelinvestments-del/campground-work-list-site.git</span><span class="ln out">   f6d7cc9..7ce38c5  main -&gt; main</span><span class="ln cmd"><span class="ps">$</span> git log --oneline | head -3</span><span class="ln out">7ce38c5 Add terminal log page and link it from the project page</span><span class="ln out">f6d7cc9 Add &#x27;Now on GitHub&#x27; line under the headline</span><span class="ln out">32c29c8 First version: project page</span></pre></div>
+ </section>
+ <section class="sec"><span class="eyebrow">After the push</span><h2>Checking the result</h2>
+<div class="term"><div class="term-bar"><span class="dots"><i></i><i></i><i></i></span><span class="tt">~/work/term/campground-work-list-site · bash</span><button class="btn btn-ghost btn-sm copybtn" type="button" aria-label="Copy commands"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2" /><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></svg><span>Copy commands</span></button></div><pre><span class="ln cmd"><span class="ps">$</span> git status --short</span><span class="ln out"> M terminal-log.html</span><span class="ln cmd"><span class="ps">$</span> git log --oneline | head -3</span><span class="ln out">7ce38c5 Add terminal log page and link it from the project page</span><span class="ln out">f6d7cc9 Add &#x27;Now on GitHub&#x27; line under the headline</span><span class="ln out">32c29c8 First version: project page</span><span class="ln cmd"><span class="ps">$</span> gh repo view kemppelinvestments-del/campground-work-list-site --json visibility,url</span><span class="ln out">{&quot;url&quot;:&quot;https://github.com/kemppelinvestments-del/campground-work-list-site&quot;,&quot;visibility&quot;:&quot;PUBLIC&quot;}</span><span class="ln cmd"><span class="ps">$</span> git diff HEAD~1 --stat</span><span class="ln out"> index.html        |  2 +-</span><span class="ln out"> terminal-log.html | 67 +++++++++++++++++++++++++++++++++++++++++++++++++++++++</span><span class="ln out"> 2 files changed, 68 insertions(+), 1 deletion(-)</span></pre></div>
+  <div class="nav-links"><a class="btn btn-secondary" href="./"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7" /><path d="M19 12H5" /></svg>Back to the project page</a><a class="btn btn-ghost" href="https://github.com/kemppelinvestments-del/campground-work-list-site"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>Code on GitHub</a></div>
+ </section>
 </main>
-<footer><div class="wrap">Made by Carter Kemppel, Jonesville, NC.</div></footer></body></html>
+<footer class="footer"><div class="container"><span>Made by Carter Kemppel, Jonesville, NC.</span><a href="./">Project page</a></div></footer>
+<script>
+document.querySelectorAll('.term').forEach(t=>{const b=t.querySelector('.copybtn'),l=b.querySelector('span');b.onclick=async()=>{const txt=[...t.querySelectorAll('.cmd')].map(x=>x.textContent.replace(/^\$ /,'')).join('\n');try{await navigator.clipboard.writeText(txt);l.textContent='Copied'}catch{l.textContent='Copy failed'}setTimeout(()=>l.textContent='Copy commands',1500)}});
+</script>
+</body></html>
