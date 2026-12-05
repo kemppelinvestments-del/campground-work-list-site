@@ -56,8 +56,35 @@ $ git config user.name &#x27;Carter Kemppel&#x27;
 $ git config user.email kemppelinvestments@gmail.com
 $ git config user.name
 Carter Kemppel
+$ git add -A
+$ git status --short
+M  index.html
+A  terminal-log.html
+$ git commit -m &#x27;Add terminal log page and link it from the project page&#x27;
+[main 7ce38c5] Add terminal log page and link it from the project page
+ 2 files changed, 64 insertions(+), 1 deletion(-)
+ create mode 100644 terminal-log.html
+$ git push origin main
+To https://github.com/kemppelinvestments-del/campground-work-list-site.git
+   f6d7cc9..7ce38c5  main -&gt; main
+$ git log --oneline | head -3
+7ce38c5 Add terminal log page and link it from the project page
+f6d7cc9 Add &#x27;Now on GitHub&#x27; line under the headline
+32c29c8 First version: project page
 </pre>
-
+<h2>After the push</h2><pre>$ git status --short
+ M terminal-log.html
+$ git log --oneline | head -3
+7ce38c5 Add terminal log page and link it from the project page
+f6d7cc9 Add &#x27;Now on GitHub&#x27; line under the headline
+32c29c8 First version: project page
+$ gh repo view kemppelinvestments-del/campground-work-list-site --json visibility,url
+{&quot;url&quot;:&quot;https://github.com/kemppelinvestments-del/campground-work-list-site&quot;,&quot;visibility&quot;:&quot;PUBLIC&quot;}
+$ git diff HEAD~1 --stat
+ index.html        |  2 +-
+ terminal-log.html | 67 +++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 2 files changed, 68 insertions(+), 1 deletion(-)
+</pre>
 <p><a href="./">Back to the project page</a> &middot; <a href="https://github.com/kemppelinvestments-del/campground-work-list-site">Code on GitHub</a></p>
 </main>
 <footer><div class="wrap">Made by Carter Kemppel, Jonesville, NC.</div></footer></body></html>
