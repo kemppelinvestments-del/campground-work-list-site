@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campground Daily Work List</title>
+<meta name="description" content="A one-page project site: how I turn a campground's arrivals and departures into a daily staff work list.">
+<style>
+:root{--main:#1f5f46;--ink:#17201b;--mute:#566159;--bg:#f6f3ec;--card:#fffdf8;--line:#ddd6c6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:900px;margin:0 auto;padding:0 6vw}
+header{background:var(--main);color:#fff;padding:64px 0 54px}
+.eyebrow{font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:13px;opacity:.85}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.05;margin:.3em 0 .3em;letter-spacing:-.02em}
+header p{font-size:clamp(18px,2.3vw,22px);max-width:36em;margin:0;opacity:.95}
+section{padding:34px 0 8px}
+h2{font-size:24px;margin:0 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin:12px 0}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px 16px 58px;position:relative}
+.steps li:before{content:counter(s);position:absolute;left:16px;top:14px;width:28px;height:28px;border-radius:50%;background:var(--main);color:#fff;font-weight:700;display:grid;place-items:center;font-size:14px}
+a{color:var(--main);font-weight:600}
+a:focus-visible{outline:3px solid #d9822b;outline-offset:2px}
+.btn{display:inline-block;margin-top:6px;background:var(--main);color:#fff;text-decoration:none;padding:12px 18px;border-radius:10px}
+.btn:focus-visible{outline-color:#fff}
+footer{padding:34px 0 50px;color:var(--mute);font-size:15px}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="eyebrow">Project page</div><h1>Campground Daily Work List</h1>
+<p>Turn the day&rsquo;s arrivals, departures and notes into one page that tells staff what to do.</p></div></header>
+<main class="wrap">
+<section><h2>What it is</h2>
+<div class="card"><p>Every morning at a campground, someone has to work out who is leaving, who is arriving, who still owes money and what needs fixing. The software I built for my own campground organizes check-ins and check-outs, tracks who is due for payment and creates a daily employee work list from arrivals and departures. It is in use at Hometown Campground.</p>
+<p>This page also covers a small AI skill for the same job: paste in messy front-desk notes and get back a one-page list.</p></div></section>
+<section><h2>What the list covers</h2>
+<ol class="steps">
+<li><b>Turnovers.</b> Sites where one guest leaves and another arrives the same day, with the cleaning window between them.</li>
+<li><b>Departures and arrivals.</b> By time, with hookups, rig size and special requests.</li>
+<li><b>Payments due.</b> Balances owed at check-in, at check-out, or overdue.</li>
+<li><b>Maintenance and notices.</b> Broken items, leaks and things to tell arriving guests.</li>
+<li><b>Questions.</b> Anything unclear or guessed, so staff do not rely on a bad assumption.</li>
+</ol></section>
+<section><h2>Why it matters</h2>
+<div class="card"><p>A written plan for the day means staff spend less time asking each other what is next. The list never invents a time or amount. If something is missing, it says so.</p></div></section>
+<section><h2>See the code</h2>
+<div class="card"><p>The skill and its test examples (all made-up data) are public on GitHub. Anyone can read the instructions, copy them or suggest a change.</p>
+<a class="btn" href="https://github.com/kemppelinvestments-del/campground-daily-work-list" rel="noopener">View the skill on GitHub</a>
+<p style="margin-top:14px">The code for this page: <a href="https://github.com/kemppelinvestments-del/campground-work-list-site" rel="noopener">campground-work-list-site</a></p></div></section>
+</main>
+<footer><div class="wrap">Made by Carter Kemppel, Jonesville, NC. <a href="https://carter-kemppel.vercel.app" rel="noopener">Portfolio</a></div></footer>
+</body>
+</html>
